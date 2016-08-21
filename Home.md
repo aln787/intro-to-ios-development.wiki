@@ -3,7 +3,7 @@
   - git checkout https://github.com/aln787/intro-to-ios-development.git
 - [Lecture Slides](https://docs.google.com/presentation/d/1GAf7c5forZ3pvrTeKx4WBO36IsaFpBS3rbZtPynuprE/edit?usp=sharing)
 
-##Project tags (e.g. `git checkout 1`)
+##Project tags (e.g. `git checkout 1 to checkout the starter project`)
 - 1               Starter Project
 - 2               Initial elements added to the storyboard and assetcatalog.
 - 3               Answer button and question label added, with the question label hidden.
