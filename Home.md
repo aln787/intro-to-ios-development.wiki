@@ -1,6 +1,6 @@
 #Course materials
 - [Class Materials](https://github.com/aln787/intro-to-ios-development)
-  - `git checkout https://github.com/aln787/intro-to-ios-development.git`
+  - `git clone https://github.com/aln787/intro-to-ios-development.git`
 - [Lecture Slides](https://docs.google.com/presentation/d/1GAf7c5forZ3pvrTeKx4WBO36IsaFpBS3rbZtPynuprE/edit?usp=sharing)
 
 ##Project tags (e.g. `git checkout 1 to checkout the starter project`)
